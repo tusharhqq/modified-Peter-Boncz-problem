@@ -16,7 +16,7 @@ DuckDB was used. No indexes are created.
 1. Expand each friendship into both directions because either `(p1, p2)` or `(p2, p1)` denotes a friendship.
 2. Combine likes and dislikes into an `opinion` table.
 3. Join friends to their likes and dislikes, using anti-joins to remove artists on which the user already has an opinion.
-4. Recommend an artist when at least one friend likes it and no friend dislikes it.
+4. Recommend an artist when the user neither likes nor dislikes the artist, at least one friend likes it, and no friend dislikes it.
 
 ## Homework example
 
