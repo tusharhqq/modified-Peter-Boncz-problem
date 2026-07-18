@@ -18,6 +18,16 @@ Given:
 
 The query normalizes friendships in both directions, unions likes and dislikes into an opinion relation, then uses anti-joins to exclude existing and conflicting opinions.
 
+Before tables: 
+like 150,000 rows; 
+dislike 150,000 rows; 
+friend 750,000 rows.
+
+After tables: 
+ishouldlike 2,196,781 rows;
+myfriendlikes 7,174,700 rows;
+myfrienddislikes 6,963,890 rows.
+
 ## Run
 
 ```bash
